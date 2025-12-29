@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Panel Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🗂️ Panel de Administración</h1>
+    <button type="button" onclick="salirPublico()">➡️ Publicar Noticia</button>
+</header>
+
+<div class="container">
+
+    <div class="formulario">
+        <h2>📝 Nueva Noticia</h2>
+
+        <input type="text" id="titulo" placeholder="Título">
+        <textarea id="parrafo" placeholder="Contenido"></textarea>
+        <input type="file" id="imagen" accept="image/*">
+        <button onclick="guardarNoticia()">💾 Guardar noticia</button>
+    </div>
+
+    <div id="noticias"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
